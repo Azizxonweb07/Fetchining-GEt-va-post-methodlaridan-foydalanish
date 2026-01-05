@@ -22,20 +22,20 @@ function renderPosts() {
 
   posts.slice(0, 10).forEach((post) => {
     // faqat birinchi 10 ta post
-    const div = document.createElement("div");
-    div.classList.add("post");
-    div.innerHTML = `
+    const box = document.createElement("div");
+    box.classList.add("post");
+    box.innerHTML = `
       <h2>${post.title}</h2>
       <p>${post.body}</p>
     `;
-    postsContainer.appendChild(div);
+    postsContainer.appendChild(box);
   });
 }
 
 // 3️⃣ POST yangi post
 form.addEventListener("submit", async (e) => {
   e.preventDefault();
-  
+
   if (bodyInput.value.length < 10) {
     alert("Belgilar soni kam");
     return;
