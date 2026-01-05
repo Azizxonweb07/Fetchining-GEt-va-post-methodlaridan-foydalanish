@@ -3,10 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Posts Project</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div id="text"></div>
+    <div class="container">
+      <h1>Frontend Mentor Posts</h1>
+
+      <!-- POST form -->
+      <form id="postForm">
+        <input type="text" id="title" placeholder="Post Title" required />
+        <textarea id="body" placeholder="Post Body" required></textarea>
+        <button type="submit">Add Post</button>
+      </form>
+
+      <!-- Posts list -->
+      <div id="posts" class="posts"></div>
+    </div>
+
     <script src="app.js"></script>
   </body>
 </html>
